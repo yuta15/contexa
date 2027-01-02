@@ -6,7 +6,7 @@ Organization内で再利用できるテンプレートを使い、新しいCodeb
 
 ## 利用条件
 
-- テンプレートはOrganizationに紐づいている。
+- テンプレートは[Organization](../0004_organization/organization-management.md)に紐づいている。
 - テンプレートを利用するCodebaseは新規作成する。
 
 ## 機能仕様
@@ -22,16 +22,3 @@ Organization内で再利用できるテンプレートを使い、新しいCodeb
 
 - テンプレートの適用はCodebaseの作成時に行う。
 - 既存Codebaseに対してテンプレートを再適用しない。
-
-## 関連仕様
-
-- [Organizationの管理](../0004_organization/organization-management.md)
-- [GitHub連携とCodebaseの登録・作成](github-codebase-management.md)
-
-## 関連Issue
-
-- [#9 Organizationテンプレートの管理・初回適用を定義する](https://github.com/yuta15/contexa/issues/9)
-
-## 関連コンセプト
-
-- [テンプレートの管理](../../concept/template-management.md)

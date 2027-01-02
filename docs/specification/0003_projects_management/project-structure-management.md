@@ -6,7 +6,7 @@ Organization内のプロジェクトを、ComponentとCodebaseの関係で表現
 
 ## 利用条件
 
-- 操作対象のプロジェクトはOrganizationに紐づいている。
+- 操作対象のプロジェクトは[Organization](../0004_organization/organization-management.md)に紐づいている。
 - 操作主体には対象Organizationのリソースを管理する権限がある。
 
 ## 機能仕様
@@ -24,17 +24,3 @@ Organization内のプロジェクトを、ComponentとCodebaseの関係で表現
 - 一つのCodebaseを複数のComponentまたはProjectに同時に所属させない。
 - Codebaseの登録を解除しても、外部リポジトリを削除しない。
 - Componentの分割方法に特定のアーキテクチャや技術構成を要求しない。
-
-## 関連仕様
-
-- [Organizationの管理](../0004_organization/organization-management.md)
-- [GitHub連携とCodebaseの登録・作成](../0002_codebase_provisioning/github-codebase-management.md)
-
-## 関連Issue
-
-- [#7 プロジェクト構成と管理リポジトリの振る舞いを定義する](https://github.com/yuta15/contexa/issues/7)
-
-## 関連コンセプト
-
-- [プロジェクトの構成](../../concept/project-structure.md)
-- [コンテキストの管理](../../concept/context-management.md)
