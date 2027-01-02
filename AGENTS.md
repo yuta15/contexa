@@ -1,21 +1,16 @@
-# ドキュメント
+# ルール
 
-ドキュメントが必要な場合は、`docs/README.md`を参照の上必要な情報だけを読み取る
+- ドキュメントは `docs/README.md` を起点に、必要な情報のみを参照する。
+- 変更作業は最新の `origin/main` を起点とした Worktree 内で行う。
+- 対応するカスタムエージェントが存在する作業は委譲する。
+- メインエージェントは意思決定、作業調整、結果の統合を担当する。
 
 # コマンド一覧
 
-以下Shellを用意している。用途に応じて利用する。
-
-- PRを作成する
-`.codex/scripts/create-pr.sh`
-
-- 未コミットのファイル一覧を取得する
-`.codex/scripts/list-change-files.sh`
-
-
-# ルール
-- 開発時には最新の`origin/main`を起点とした`worktree`内で変更作業を実施する。
+- PR作成: `.codex/scripts/create-pr.sh`
+- 未コミットファイル一覧: `.codex/scripts/list-change-files.sh`
 
 # 禁止事項
-- 許可なく破壊的なGit操作を行うこと。
-- 認証情報やシークレットをコミットすること。
+
+- 許可のない破壊的なGit操作。
+- 認証情報やシークレットのコミット。
