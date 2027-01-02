@@ -6,11 +6,11 @@
 
 | ディレクトリ | 管理対象 |
 | --- | --- |
-| `0001_user/` | ユーザー |
-| `0002_codebase_provisioning/` | コードベースの初期構築とプロビジョニング |
-| `0003_projects_management/` | プロジェクト管理 |
-| `0004_organization/` | 組織 |
-| `0005_authorization/` | 認可 |
+| [`0001_user/`](0001_user/README.md) | ユーザー |
+| [`0002_codebase_provisioning/`](0002_codebase_provisioning/README.md) | コードベースの初期構築とプロビジョニング |
+| [`0003_projects_management/`](0003_projects_management/README.md) | プロジェクト管理 |
+| [`0004_organization/`](0004_organization/README.md) | 組織 |
+| [`0005_authorization/`](0005_authorization/README.md) | 認可 |
 
 各機能仕様の詳細は、配下のREADME.mdを参照する。
 
@@ -23,7 +23,7 @@
 ## 管理方針
 
 - 機能の責務と境界に応じて文書を分割・配置する。
-- `docs/specification/template.md` をテンプレートとする。
+- [仕様書テンプレート](templates.md)を使用する。
 - ファイル名はケバブケースとする。
 - 内容の重複を避け、関連文書は相対リンクで参照する。
 - 現行仕様のみを管理する。

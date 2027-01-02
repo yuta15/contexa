@@ -3,9 +3,9 @@ description = "確定済みの設計判断を日本語のADRとして記録す�
 config_file = "agents/create-adr.toml"
 
 [agents.create-design]
-description = "Creates or updates design documents from caller-provided design content."
+description = "提示された設計内容を日本語の設計書として記録する担当エージェント。"
 config_file = "agents/create-design.toml"
 
 [agents.create-specification]
-description = "Creates or updates specification documents from caller-provided requirements."
+description = "提示された機能仕様を日本語の仕様書として記録する担当エージェント。"
 config_file = "agents/create-specification.toml"
