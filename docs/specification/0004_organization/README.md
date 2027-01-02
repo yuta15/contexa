@@ -6,5 +6,6 @@
 
 | タイトル | 概要 | ファイル名 |
 | --- | --- | --- |
+| Organizationの管理 | Organizationを単位とするリソース管理 | [organization-management.md](organization-management.md) |
 
 ファイル名は`docs/specification/`全体で一意にする。
