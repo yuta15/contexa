@@ -10,6 +10,8 @@
 
 # コマンド一覧
 
+必要に応じて以下コマンドを利用すること
+
 - PR作成: `.codex/scripts/create-pr.sh`
 - 未コミットファイル一覧: `.codex/scripts/list-change-files.sh`
 
