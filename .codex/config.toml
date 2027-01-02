@@ -1,0 +1,23 @@
+[agents.design]
+description = "仕様・既存設計・ADRと実装を照合し、現在有効な設計を docs/design/ に整合させる設計担当エージェント。"
+config_file = "agents/design.toml"
+
+[agents.implementer]
+description = "確定した仕様と設計に従い、対象リポジトリのコード・定義とテストを実装・検証する担当エージェント。"
+config_file = "agents/implementer.toml"
+
+[agents.test-designer]
+description = "確定した機能仕様と現行設計から、保証すべき振る舞い、検証範囲と検証方法を定義するテスト設計担当エージェント。"
+config_file = "agents/test-designer.toml"
+
+[agents.reviewer]
+description = "複数リポジトリにまたがる仕様、設計、実装、テストの整合性を評価するレビュー専用エージェント。"
+config_file = "agents/reviewer.toml"
+
+[agents.architecture-reviewer]
+description = "システム全体の構造、コンポーネント間の契約と依存関係、横断的な整合性を評価するレビュー専用エージェント。"
+config_file = "agents/architecture-reviewer.toml"
+
+[agents.refinement]
+description = "GitHub Project の既存 Issue を具体的な約4時間の Task に分割し、完了条件、親子関係、依存関係を整えるエージェント。"
+config_file = "agents/refinement.toml"
